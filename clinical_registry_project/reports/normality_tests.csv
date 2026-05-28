@@ -1,0 +1,6 @@
+Variable,n,Shapiro-Wilk W,p-value,Normal (p>0.05)
+ALT_UL,1269,0.7299,0.0,No
+AST_UL,1406,0.8025,0.0,No
+bilirubin_mgdL,1280,0.9661,0.0,No
+GGT_UL,1406,0.6709,0.0,No
+albumin_gdL,1326,0.9991,0.756827,Yes

@@ -1,0 +1,5 @@
+step,check,affected,action
+1,Duplicate rows,15,Removed
+2,Implausible bmi (<10.0 or >80.0),11,Flagged (not removed)
+3,Missing: bmi,51,Retained as NaN
+4,Missing: fibrosis_stage,48,Retained as NaN
