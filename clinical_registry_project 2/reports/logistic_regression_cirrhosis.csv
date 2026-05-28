@@ -1,9 +1,0 @@
-Feature,Coefficient,Odds Ratio
-sex_num,0.1254,1.1337
-ALT_UL,0.0958,1.1006
-bmi,0.0607,1.0625
-age_at_diagnosis,0.0061,1.0061
-bilirubin_mgdL,-0.0144,0.9857
-albumin_gdL,-0.0554,0.9461
-AST_UL,-0.1121,0.8939
-GGT_UL,-0.1343,0.8743
