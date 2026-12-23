@@ -94,6 +94,9 @@ pip install -r requirements.txt
 
 # 3. Run the full pipeline
 python run_pipeline.py
+
+# 4. Start the interactive Streamlit dashboard
+streamlit run dashboard.py
 ```
 
 Outputs are written to `data/` and `reports/`.
